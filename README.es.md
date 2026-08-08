@@ -11,6 +11,9 @@ detrás, y los fallos que me hicieron cambiar de opinión.
 
 ---
 
+**Empieza aquí: [Architecture](ARCHITECTURE.md)** — un turno de punta a punta,
+las decisiones detrás y lo que cuestan. (En inglés, como las notas.)
+
 ## Las notas
 
 | | |

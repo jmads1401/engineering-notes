@@ -46,6 +46,20 @@ response the guard *would* have blocked. Go and read them. Two things happen:
 Only when the second pile stops growing do you flip to enforce, per tenant,
 watching the same log.
 
+## How it ended
+
+It is in `enforce` now. The shadow period did what it was supposed to do: the
+false-positive pile stopped growing before the flip, so nothing broke on the day
+it started blocking.
+
+The numbers since are worth reporting plainly, because they are the case for
+regenerating rather than falling back on the first dirty verdict: of 30 blocked
+responses, 20 came back clean after one regeneration. Two thirds of the blocks
+cost the patient nothing but a little latency. Ten fell through to the fallback
+message — the honest cost of the guard, and small enough to keep paying.
+
+Had I skipped shadow, I would have learned the same numbers from customers.
+
 ## The detail that matters more than it looks
 
 An unrecognised mode string degrades to `shadow`, never to `enforce`:
