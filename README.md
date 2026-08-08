@@ -11,6 +11,9 @@ the reasoning behind them, and the failures that changed my mind.
 
 ---
 
+**Start here: [Architecture](ARCHITECTURE.md)** — one turn end to end, the
+decisions behind it, and what they cost.
+
 ## The notes
 
 | | |
